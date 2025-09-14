@@ -1,0 +1,32 @@
+{
+  "graph": {
+    "nodes": [
+      {
+        "$type": "txt",
+        "index": 0,
+        "name": "Start",
+        "logic": "{}"
+      },
+      {
+        "$type": "txt",
+        "index": 1,
+        "name": "Add",
+        "logic": "{\"operation\": \"add\"}"
+      }
+    ],
+    "transitions": [
+      {
+        "destination": 1
+      },
+      {
+        "destination": -1
+      }
+    ],
+    "name": "AdditionGraph"
+  },
+  "context": {
+    "operandA": 10,
+    "operandB": 5,
+    "result": 0
+  }
+}
